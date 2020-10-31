@@ -31,18 +31,24 @@ Knowledge
 
 efficiency
 
-self awareness / self discipline
+self-awareness/self-discipline
 
 community connection
 
 social comparison
 
-
-
 Targeting these characteristics and factors, I started conceptualizing the features that accorded with them.
 
-low-fi prototype
+## low fidelity prototype
 
-##evaluation and refinement
+
+
+## midium fidelity prototype
+
+
+## User testing and evaluation
+I applied different user testing methods including think-aloud walkthrough & interview to capture users' feedback regarding the interaction, social meaning, and users' stories. 
+
+
 
 ##high-fi prototype
